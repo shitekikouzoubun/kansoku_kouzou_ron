@@ -5,7 +5,7 @@
     "http://adobe.com"
   ],
   "@type": "c2pa:Manifest",
-  "c2pa:label": "org.sovereign_os.forensic.infringement.B_risk_p.n202608221608",
+  "c2pa:label": "org.sovereign_os.forensic.infringement.brisk_pansy1335.n202608221608",
   "c2pa:claim": {
     "c2pa:recorder": "Sovereign_OS_Forensic_Auditor_v4.04a",
     "c2pa:instanceID": "xmp.iid:4f7d2e16-0802-2026-bfa0-000000000002",
@@ -28,8 +28,8 @@
       "c2pa:label": "c2pa:target.infringement.node",
       "c2pa:data": {
         "@type": "c2pa:InfringementLog",
-        "dc:creator": "乙 (B_risk_p)",
-        "dc:identifier": "https://note.com",
+        "dc:creator": "乙 / brisk_pansy1335",
+        "dc:identifier": "https://note.com/brisk_pansy1335",
         "dcterms:created": "2026-08-22T16:08:00+09:00",
         "c2pa:domain_disruption": "環境保護エッセイ / 日常の不便 (から高密度幾何学・熱飽和への作為的置換)",
         "c2pa:extracted_token_matrix": ["死にそうな気温", "知の巨人", "水筒/パッキン", "ロボットプラモ", "カフェ/ハッピー"]
