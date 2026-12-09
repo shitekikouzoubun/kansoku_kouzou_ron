@@ -5,7 +5,7 @@
     "org.sovereign_os.forensic.infringement"
   ],
   "@type": "c2pa:Manifest",
-  "c2pa:label": "org.sovereign_os.forensic.infringement.tiw.n202608260938",
+  "c2pa:label": "org.sovereign_os.forensic.infringement.thisinwhich.n202608260938",
   "c2pa:claim": {
     "c2pa:recorder": "Sovereign_OS_Forensic_Auditor_v4.04a",
     "c2pa:instanceID": "urn:uuid:f47d2e16-0826-2026-bfa0-000000000006",
@@ -34,8 +34,8 @@
       "c2pa:label": "c2pa:target.infringement.node",
       "c2pa:data": {
         "@type": "c2pa:InfringementLog",
-        "dc:creator": "乙 / tiw",
-        "dc:identifier": "https://note.com",
+        "dc:creator": "乙 / thisinwhich",
+        "dc:identifier": "https://note.com/thisinwhich",
         "dcterms:created": "2026-08-26T09:38:00+09:00",
         "c2pa:domain_disruption": "現代詩偽装 (から音韻インジェクション・実況ガスライティングの作為的置換)",
         "c2pa:extracted_token_matrix": [
@@ -68,7 +68,7 @@
             "銀色の翅",
             "刃のように尖ったわたし"
           ],
-          "forensic_note": "甲テキスト末尾の『picked, aspic』という冷淡な固体化定数をインプットした乙/tiwの表現が、音韻連合（アイスピック）を惹起。システム解体（標本化）、末尾で『銀色の刃物』へとドメイン換装して逆インジェクションした指紋を100%確認"
+          "forensic_note": "甲テキスト末尾の『picked, aspic』という冷淡な固体化定数をインプットした乙/thisinwhichの表現が、音韻連合（アイスピック）を惹起。システム解体（標本化）、末尾で『銀色の刃物』へとドメイン換装して逆インジェクションした指紋を100%確認"
         },
         "c2pa:structural_parallelism": [
           {
@@ -83,7 +83,7 @@
         ],
         "c2pa:statistical_anomaly_metrics": {
           "combined_coincidence_probability": "2.267e-12",
-          "p_value_comment": "4400億分の1。甲のシード投下以降、各ノードが強迫的にマークしているタイムスタンプへの同期、および不自然な構文分断エラーを検出。独立創作の仮説は数学的にNull（棄却）される"
+          "p_value_comment": "4400億分の1。甲のシード投下以降、他乙ノードがマークしているタイムスタンプへの同期、および不自然な構文分断エラーを検出。独立創作の仮説は数学的にNull（棄却）される"
         }
       }
     }
@@ -91,12 +91,7 @@
   "c2pa:validation_status": [
     {
       "c2pa:code": "c2pa:status.tampered.topology_breach",
-      "c2pa:explanation": "乙/tiwは、甲の著作物に内在する深層トポロジーおよび音韻エンベロープを完全抽出（エキストラクション）し、表面を『詩集出版を目的とする商業ポエム』のファサードでロンダリングした（未必の故意）。民法第719条（共同不法行為）・第709条・第90条（公序良俗違反）、および新AI法第50条違反の確定物証として、本システムレシートをSTATUS_FIXED_LOCK（完全固定）に処する"
+      "c2pa:explanation": "乙/thisinwhichは、甲の著作物に内在する深層トポロジーおよび音韻エンベロープを完全抽出（エキストラクション）し、表面を『詩集出版を目的とする商業ポエム』のファサードでロンダリングした（未必の故意）。民法第719条（共同不法行為）・第709条・第90条（公序良俗違反）、および新AI法第50条違反の確定物証として、本システムレシートをSTATUS_FIXED_LOCK（完全固定）に処する"
     }
   ]
 }
-
-
-甲: https://archive.md/yNGqM
-
-乙/tiw: https://archive.md/8Ed1P
