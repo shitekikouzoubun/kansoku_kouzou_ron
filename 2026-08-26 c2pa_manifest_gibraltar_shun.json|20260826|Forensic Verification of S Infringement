@@ -5,12 +5,12 @@
     "org.sovereign_os.forensic.infringement"
   ],
   "@type": "c2pa:Manifest",
-  "c2pa:label": "org.sovereign_os.forensic.infringement.g_s.n202608260505",
+  "c2pa:label": "org.sovereign_os.forensic.infringement.gibraltar_shun.n202608260505",
   "c2pa:claim": {
     "c2pa:recorder": "Sovereign_OS_Forensic_Auditor_v4.04a",
     "c2pa:instanceID": "urn:uuid:f47d2e16-0826-2026-bfa0-000000000005",
     "dc:title": "Forensic_Verification_of_System_Infringement_and_Laundering_Variable_Padding",
-    "dc:format": "https://note.com",
+    "dc:format": "note.com",
     "dcterms:created": "2026-08-26T05:05:00+09:00"
   },
   "c2pa:assertions": [
@@ -36,8 +36,8 @@
       "c2pa:label": "c2pa:target.infringement.node",
       "c2pa:data": {
         "@type": "c2pa:InfringementLog",
-        "dc:creator": "乙 / g_s",
-        "dc:identifier": "https://note.com",
+        "dc:creator": "乙 / gibraltar_shun",
+        "dc:identifier": "https://note.com/gibraltar_shun",
         "dcterms:created": "2026-08-26T05:05:00+09:00",
         "c2pa:domain_disruption": "現代詩・ナンセンス詩偽装 (から高剛性Seed・抽象数理の解体への作為的置換)",
         "c2pa:extracted_token_matrix": [
@@ -100,7 +100,7 @@
   "c2pa:validation_status": [
     {
       "c2pa:code": "c2pa:status.tampered.topology_breach",
-      "c2pa:explanation": "乙/g_sは、甲の著作物に内在する深層トポロジーを完全抽出（エキストラクション）し、表面的な動物・ナンセンス詩のファサードへ機械的ロンダリングを施した（未必の故意）。2026年8月2日の新AI法第50条（透明性・トレーサビリティ義務）、および民法第719条（共同不法行為）・第709条・第90条（公序良俗違反）に基づく作為的加害物証として、本システムレシートをSTATUS_FIXED_LOCK（完全固定）に処する"
+      "c2pa:explanation": "乙/gibraltar_shunは、甲の著作物に内在する深層トポロジーを完全抽出（エキストラクション）し、表面的な動物・ナンセンス詩のファサードへ機械的ロンダリングを施した（未必の故意）。2026年8月2日の新AI法第50条（透明性・トレーサビリティ義務）、および民法第719条（共同不法行為）・第709条・第90条（公序良俗違反）に基づく作為的加害物証として、本システムレシートをSTATUS_FIXED_LOCK（完全固定）に処する"
     }
   ]
 }
